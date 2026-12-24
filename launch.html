@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>전설소환 : 무너진 경계</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0b0914}
+div{position:fixed;left:50%;top:50%;width:min(100vw,177.78vh);height:min(100vh,56.25vw);transform:translate(-50%,-50%);background:url("title.webp") center/cover no-repeat}
+p{position:absolute;left:0;right:0;bottom:9%;margin:0;text-align:center;color:#ffe9b8;font:700 min(4.4vh,2.5vw)/1 serif;text-shadow:0 2px 6px #000}
+</style></head><body><div><p>불러오는 중…</p></div>
+<script>
+// 앱과 공개 주소의 시작점. 최신 빌드 번호를 캐시 없이 확인하고 그 빌드로 연다(고친 것이 바로 보이게). 확인이 안 되면 그냥 연다
+let gone = false; const go = (v) => { if (gone) return; gone = true; location.replace('index.html' + (v ? '?v=' + encodeURIComponent(v) : '')); };
+fetch('version.txt?t=' + Date.now(), { cache: 'no-store' }).then((r) => (r.ok ? r.text() : '')).then((t) => go(t.trim().split(/\s+/)[0])).catch(() => go(''));
+setTimeout(() => go(''), 4000);
+</script></body></html>
