@@ -1,0 +1,1 @@
+import{x as e}from"./index-DzsFr7kQ.js";var t=(e,t,n)=>{n>.01&&e.quad(`pw_shade`,`void main(){ put(uV[0].rgb, uV[0].a); }`,{x:0,y:0,b:[0,0,1280,720],v:[...t,n]})},n=(t,n,r,i,a)=>e(n,r,t)*(1-e(i,a,t));export{t as n,n as t};
